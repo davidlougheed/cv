@@ -1,6 +1,6 @@
 #import "../utils.typ" as u
 
-// #u.section_heading("Publications", extra: "Citations: 142, h-index: 5")
+// #u.section_heading("Publications", extra: "Citations: 152, h-index: 5")
 #u.section_heading("Publications")
 
 #let pub(title, year, authors, journal, doi) = {
@@ -9,6 +9,14 @@
     #if(doi != "") [#box[DOI:~#link("https://doi.org/" + doi)[#doi].]]
   ]
 }
+
+#let telo_pub = pub(
+  "Long-read sequencing reveals telomere inheritance patterns from human trios",
+  "2026",
+  [Yuxin Zhou, #u.me, Warren A Cheung, Isabelle Thiffault, Tomi Pastinen, Guillaume Bourque],
+  "Nature Communications",
+  "10.1038/s41467-026-78944-5"
+)
 
 #let strkit_pub = pub(
   "Read-level genotyping of short tandem repeats using long reads and single-nucleotide variation with STRkit",
@@ -58,13 +66,7 @@
 )
 
 #let pubs = (
-  pub(
-    "Long-read sequencing reveals telomere inheritance patterns from human trios",
-    "2026",
-    [Yuxin Zhou, #u.me, Warren A Cheung, Isabelle Thiffault, Tomi Pastinen, Guillaume Bourque],
-    [Accepted at Nature Communications],
-    ""
-  ),
+  telo_pub,
   pub(
     "TEExplorer: a web portal to investigate TE-epigenome associations across human cell types",
     "2026",

@@ -2,4 +2,4 @@
 
 #u.section_heading("Professional Service")
 
-- Peer Reviewer (_American Journal of Human Genetics_, _Bioinformatics_, _FACETS_)
+- Peer Reviewer (_Genome Biology_, _American Journal of Human Genetics_, _Bioinformatics_, _FACETS_)
