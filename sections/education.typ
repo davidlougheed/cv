@@ -3,9 +3,9 @@
 #let education(academic: false, short: false) = [
   #u.section_heading("Education")
 
-  // #u.edu("Ph.D.", "Department of Biology", "", "McGill University", "Montréal, QC", "2027–present")
+  #u.edu("Ph.D.", "Department of Biology", "", "McGill University", "Montréal, QC", "2027–present")
 
-  // #if not short [- _Supervisor:_ Prof. Rowan Barrett]
+  #if not short [- _Supervisor:_ Prof. Rowan Barrett]
 
   #u.edu("M.Sc.", "Department of Human Genetics", "4 / 4", "McGill University", "Montréal, QC", "2020–2022")
 
